@@ -10,7 +10,6 @@ __pycache__/
 # PyInstaller outputs
 build/
 dist/
-*.spec
 
 # Log files
 *.log
