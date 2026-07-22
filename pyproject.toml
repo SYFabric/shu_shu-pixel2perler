@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shu-shu"
+version = "1.0.0"
+description = "鼠术 - 拼豆图纸生成器，将像素图片转换为拼豆图纸"
+readme = "README.md"
+requires-python = ">=3.8"
+keywords = ["perler", "bead", "pattern", "pixel", "art"]
+authors = [
+  { name = "Developer", email = "dev@example.com" }
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Multimedia :: Graphics",
+]
+
+[project.scripts]
+shu-shu = "perler_gui:main"
+
+[project.dependencies]
+Pillow = ">=9.0"
+numpy = ">=1.21"

@@ -1,0 +1,27 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# PyInstaller outputs
+build/
+dist/
+*.spec
+
+# Log files
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# OS
+.DS_Store
